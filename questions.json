@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What does HTML stand for?",
+        "options": [
+            "Hyper Text Markup Language",
+            "High Tech Modern Language",
+            "Hyper Transfer Markup Link",
+            "Home Tool Markup Language"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Which language is used to style web pages?",
+        "options": ["HTML", "CSS", "Python", "SQL"],
+        "answer": 1
+    },
+    {
+        "question": "Which symbol is used to select an id in CSS?",
+        "options": [".", "*", "#", "&"],
+        "answer": 2
+    },
+    {
+        "question": "Which HTML tag is used for the largest heading?",
+        "options": ["<h6>", "<head>", "<h1>", "<heading>"],
+        "answer": 2
+    },
+    {
+        "question": "Which HTML tag is used to link an external JavaScript file?",
+        "options": ["<script>", "<js>", "<link>", "<style>"],
+        "answer": 0
+    },
+    {
+        "question": "Which CSS property is used to change the text color?",
+        "options": ["font-color", "color", "text-color", "fg-color"],
+        "answer": 1
+    },
+    {
+        "question": "Which keyword declares a variable that can be reassigned in JavaScript?",
+        "options": ["const", "let", "fixed", "static"],
+        "answer": 1
+    },
+    {
+        "question": "Which method selects an HTML element by its id in JavaScript?",
+        "options": [
+            "document.querySelectorAll",
+            "document.getElement",
+            "document.selectId",
+            "document.getElementById"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Which method attaches a click handler to an element?",
+        "options": ["addEventListener", "attachClick", "onClickAdd", "listenEvent"],
+        "answer": 0
+    },
+    {
+        "question": "Which CSS declaration turns an element into a flexbox container?",
+        "options": ["display: block", "display: flex", "position: flex", "flex: container"],
+        "answer": 1
+    }
+]
